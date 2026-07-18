@@ -58,7 +58,12 @@ function infoDisplay(data){
                     temp += `<h5>synonyms:`;
 
                     for(let l = 0; l<data[i].meanings[j].definitions[k].synonyms.length; l++){
-                        temp += ` ${data[i].meanings[j].definitions[k].synonyms[l]}`;
+
+                        if(l!=data[i].meanings[j].definitions[k].synonyms.length-1){
+                            temp += ` ${data[i].meanings[j].definitions[k].synonyms[l]}, `;
+                        } else{
+                            temp += ` ${data[i].meanings[j].definitions[k].synonyms[l]}.`;
+                        }
                     }
 
                     temp += "</h5>"
